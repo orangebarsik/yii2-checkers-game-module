@@ -57,12 +57,6 @@ $config = [
 		'checkers' => [
 			'class' => 'app\modules\checkers\Module',
 		],
-		'tictactoe' => [
-			'class' => 'app\modules\tictactoe\Module',
-		],
-		'seaBattle' => [
-			'class' => 'app\modules\seaBattle\Module',
-		],
 	],
     'params' => $params,
 ];
